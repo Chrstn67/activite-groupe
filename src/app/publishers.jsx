@@ -200,6 +200,7 @@ export const CONDUCTEURS = [
   "Sébastien BECUWE",
   "Hervé BRUCKER",
   "Franck ETOUKE",
+  "Thomas GARCIA",
   "Pascal GRECO",
   "Christian HUMBERT",
   "Philippe HUTTENBERGER",
